@@ -1,0 +1,27 @@
+/* src/components/NewsBoard.css */
+.news-board {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.text-center {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 2rem;
+}
+
+.badge {
+  background-color: #dc3545;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.status-message {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-top: 50px;
+}

@@ -1,0 +1,16 @@
+/* src/components/Footer.css */
+
+.footer {
+  width: 100%;
+  background-color: #333; /* A dark background, matching the navbar */
+  color: #fff;           /* White text for contrast */
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: auto; /* This is the key to making it a "sticky" footer */
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.footer p {
+  margin: 0.5rem 0; /* Add a little space between the lines of text */
+  font-size: 0.9rem;
+}
